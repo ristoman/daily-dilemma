@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T08:00:38.103Z",
+  "lastUpdated": "2026-12-18T07:42:59.562Z",
   "hypotheses": [
     {
       "id": "hyp-manual-001",
@@ -125,23 +125,6 @@
   "incidents": [],
   "weeklyMetrics": [],
   "dailyPulse": [
-    {
-      "date": "2026-09-16",
-      "pageviews": 0,
-      "votes": 0,
-      "sessions": 0,
-      "uniqueVoters": 0,
-      "voteCompletionRate": 0,
-      "returnRate": 0,
-      "shareConversion": 0,
-      "anomalies": [
-        "ANOMALY: pageviews = 0 (avg 2, -100.0%)",
-        "ANOMALY: votes = 0 (avg 2, -100.0%)",
-        "ANOMALY: sessions = 0 (avg 1, -100.0%)",
-        "ANOMALY: voteCompletionRate = 0 (avg 40, -100.0%)",
-        "ANOMALY: returnRate = 0 (avg 31, -100.0%)"
-      ]
-    },
     {
       "date": "2026-09-17",
       "pageviews": 1,
@@ -1486,6 +1469,23 @@
         "ANOMALY: votes = 0 (avg 2, -100.0%)",
         "ANOMALY: voteCompletionRate = 0 (avg 129, -100.0%)",
         "ANOMALY: returnRate = 100 (avg 14, +600.0%)"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "pageviews": 0,
+      "votes": 0,
+      "sessions": 0,
+      "uniqueVoters": 0,
+      "voteCompletionRate": 0,
+      "returnRate": 0,
+      "shareConversion": 0,
+      "anomalies": [
+        "ANOMALY: pageviews = 0 (avg 1, -100.0%)",
+        "ANOMALY: votes = 0 (avg 1, -100.0%)",
+        "ANOMALY: sessions = 0 (avg 1, -100.0%)",
+        "ANOMALY: voteCompletionRate = 0 (avg 100, -100.0%)",
+        "ANOMALY: returnRate = 0 (avg 29, -100.0%)"
       ]
     }
   ],
